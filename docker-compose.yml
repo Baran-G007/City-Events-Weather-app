@@ -1,0 +1,35 @@
+version: "3.9"
+
+services:
+  frontend:
+    build: ./frontend
+    ports:
+      - "3000:80"           
+    restart: unless-stopped
+    depends_on:
+      - backend
+    container_name: frontend-container
+
+  backend:
+    build: ./backend
+    ports:
+      - "7171:7171"      
+    environment:
+      SPRING_DATA_MONGODB_URI: mongodb://mongo:27017/webappdb   
+    depends_on:
+      - mongo
+    restart: unless-stopped
+    container_name: backend-container
+
+  mongo:
+    image: mongo:latest
+    restart: unless-stopped
+    ports:
+      - "27017:27017"       
+    volumes:
+      - mongo-data:/data/db
+    command: --quiet         
+    container_name: database-container
+
+volumes:
+  mongo-data:

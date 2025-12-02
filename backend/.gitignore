@@ -1,0 +1,32 @@
+# Spring Boot / Java
+target/
+build/
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+.sts4-cache/
+
+# Logs / temp
+*.log
+*.tmp
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment & secrets
+.env
+.env.local
+.env.prod
+.env.development
+application.properties
+application.yml
+
+# Spring Initializr
+HELP.md
