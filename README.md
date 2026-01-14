@@ -69,6 +69,10 @@ User enters a city name system fetches:
 
 - Ticketmaster (events)
 
+📑 ***API Documentation***
+
+- OpenAPI (Swagger)
+
 ---
 
 ## 🚀 Getting Started
@@ -147,6 +151,14 @@ docker-compose up -d
 ```
 
 ***
+### 📑 API Documentation
+
+**Internal and External API's**
+
+<img width="1899" height="811" alt="image" src="https://github.com/user-attachments/assets/7e4cc6ac-e7da-4dc9-84ce-dcbc1f9a82ed" />
+
+
+
 ### 🐞 Issues
 
 - Some cities return no events due to Ticketmaster limitations
